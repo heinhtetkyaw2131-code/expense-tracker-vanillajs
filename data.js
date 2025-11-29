@@ -10,52 +10,52 @@ loadDailyTrans();
 
 export function loadDailyTrans() {
   dailyTrans = loadFromStorage("dailyTrans") || [
-    {
-      date: "11 Oct",
-      totalIn: 500,
-      totalOut: 200,
+    // {
+    //   date: "11 Oct",
+    //   totalIn: 500,
+    //   totalOut: 200,
 
-      inOut: [
-        {
-          type: "out",
-          amount: 50,
-          cat: "Food",
-          time: "10:00",
-        },
-        {
-          type: "in",
-          amount: 90,
-          cat: "Allowence",
-          time: "12:00",
-        },
-        {
-          type: "out",
-          amount: 40,
-          cat: "Allowence",
-          time: "18:00",
-        },
-      ],
-    },
-    {
-      date: "12 Oct",
-      totalIn: 500,
-      totalOut: 200,
+    //   inOut: [
+    //     {
+    //       type: "out",
+    //       amount: 50,
+    //       cat: "Food",
+    //       time: "10:00",
+    //     },
+    //     {
+    //       type: "in",
+    //       amount: 90,
+    //       cat: "Allowence",
+    //       time: "12:00",
+    //     },
+    //     {
+    //       type: "out",
+    //       amount: 40,
+    //       cat: "Allowence",
+    //       time: "18:00",
+    //     },
+    //   ],
+    // },
+    // {
+    //   date: "12 Oct",
+    //   totalIn: 500,
+    //   totalOut: 200,
 
-      inOut: [
-        {
-          type: "in",
-          amount: 50,
-          cat: "Allowence",
-          time: "10:00",
-        },
-        {
-          type: "in",
-          amount: 90,
-          cat: "Allowence",
-          time: "12:00",
-        },
-      ],
-    },
+    //   inOut: [
+    //     {
+    //       type: "in",
+    //       amount: 50,
+    //       cat: "Allowence",
+    //       time: "10:00",
+    //     },
+    //     {
+    //       type: "in",
+    //       amount: 90,
+    //       cat: "Allowence",
+    //       time: "12:00",
+    //     },
+    //   ],
+    // },
   ];
 
   dailyTrans.forEach((day) => {
