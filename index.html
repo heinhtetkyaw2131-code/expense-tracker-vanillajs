@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="amount-container">
+        <div class="income">Income: $1200 |</div>
+        <div class="expense">Expense: - $300 |</div>
+        <div class="balance">Balance: $900 |</div>
+      </div>
+      <div class="btn-container">
+        <button class="income-btn income">Income</button>
+        <button class="expense-btn expense">Expense</button>
+      </div>
+    </header>
+
+    <main>
+      <h1>Transactions</h1>
+      <ul>
+        <!-- <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+        <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+        <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+        <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+        <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+        <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+        <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+        <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+        <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+        <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+        <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+        <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+        <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+        <li class="list" >
+          <div class="container-1">
+            <div class="date">03 Oct</div>
+            <div class="date">Out: $200</div>
+            <div class="date">In: $500</div>
+          </div>
+          <div class="container-2">
+            <div class="income">$50</div>
+            <div class="income">Allowence</div>
+            <div class="time">10:00</div>
+          </div>
+        </li class="list" >
+         -->
+      </ul>
+    </main>
+
+    <div class="income-popup popup" style="visibility: hidden;">
+      <h2>Income</h2>
+      <div><input class="income-amount" type="number" placeholder="Amount" /></div>
+      <div><input class="income-cat" placeholder="Category of income" /></div>
+      <div><input type="datetime-local" class="income-date-time"/></div>
+      
+      <button class="add-income-btn income">Add</button>
+      <i class="fa-solid fa-xmark xmark js-xmark"></i>
+    </div>
+
+    <div class="expense-popup popup" style="visibility: hidden;">
+      <h2>Expense</h2>
+      <div><input class="expense-amount" type="number" placeholder="Amount" /></div>
+      <div><input class="expense-cat" placeholder="Category of expense" /></div>
+      <div><input class="expense-date-time" type="datetime-local" /></div>
+      <button class="add-expense-btn expense">Add</button>
+      <i class="fa-solid fa-xmark js-xmark2 xmark"></i>
+    </div>
+
+    <div id="overlay" style="visibility: hidden;"></div>
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
